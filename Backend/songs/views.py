@@ -13,6 +13,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from yt_dlp.networking.impersonate import ImpersonateTarget
 import imageio_ffmpeg
+from django.http import HttpResponse
 
 from .models import Song
 
@@ -442,3 +443,10 @@ class SongDeleteView(APIView):
             return Response(
                 {"error": "Song not found"}, status=status.HTTP_404_NOT_FOUND
             )
+
+
+# cron job 
+def health_check(request):
+    return HttpResponse("OK")
+
+
