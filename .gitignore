@@ -37,3 +37,9 @@ db.sqlite3
 # Secrets
 cookies.txt
 Backend/cookies.txt
+
+# Android Signing Keys
+*.jks
+*.jks.base64
+release.jks
+release.jks.base64
