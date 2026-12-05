@@ -25,7 +25,7 @@ dist-ssr
 *.sw?
 
 # Django / Python
-.venv/
+.venv/``
 Backend/.venv/
 __pycache__/
 *.pyc
@@ -39,7 +39,7 @@ cookies.txt
 Backend/cookies.txt
 
 # Android Signing Keys
-*.jks
+*.jks`
 *.jks.base64
 release.jks
 release.jks.base64
